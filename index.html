@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXE — Premium Fashion Store</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ── SEARCH OVERLAY ── -->
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close">
+            <i class="bi bi-x-lg"></i>
+        </button>
+        <div class="search-inner">
+            <input type="text" placeholder="Search for products..." />
+            <div class="mt-3" style="font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                Popular: Dresses · Bags · Watches · Perfumes
+            </div>
+        </div>
+    </div>
+
+    <!-- ── ANNOUNCEMENT BAR ── -->
+    <div class="announcement">
+        <i class="bi bi-star-fill me-2"></i>
+        Free shipping on orders over $150 — Use code: LUXE20 for 20% off
+        <i class="bi bi-star-fill ms-2"></i>
+    </div>
+
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">LUXE</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+                style="color:var(--accent)">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link" href="#">New Arrivals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Men</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <div class="nav-icon search-open-btn">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <div class="nav-icon"><i class="bi bi-person"></i></div>
+                    <div class="nav-icon">
+                        <i class="bi bi-heart"></i>
+                        <div class="cart-badge">2</div>
+                    </div>
+                    <div class="nav-icon">
+                        <i class="bi bi-bag"></i>
+                        <div class="cart-badge">4</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-label">New Collection 2025</div>
+                    <h1 class="hero-title">
+                        Wear Your<br /><em>Finest</em><br />Chapter
+                    </h1>
+                    <p class="hero-desc">
+                        Curated fashion for those who understand that style is not about trends — it's about a timeless
+                        statement.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#" class="btn-primary-luxe">Explore Collection</a>
+                        <a href="#" class="btn-outline-luxe">View Lookbook</a>
+                    </div>
+                    <div class="d-flex gap-4 mt-5">
+                        <div>
+                            <div
+                                style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--cream)">
+                                2K+</div>
+                            <div
+                                style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                                Products</div>
+                        </div>
+                        <div style="width:1px;background:rgba(245,240,232,0.1)"></div>
+                        <div>
+                            <div
+                                style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--cream)">
+                                50K+</div>
+                            <div
+                                style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                                Clients</div>
+                        </div>
+                        <div style="width:1px;background:rgba(245,240,232,0.1)"></div>
+                        <div>
+                            <div
+                                style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--cream)">
+                                4.9★</div>
+                            <div
+                                style="font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                                Rating</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-flex justify-content-end">
+                    <div class="hero-image-wrap">
+                        <div class="hero-img-placeholder">
+                            <i class="bi bi-bag-heart hero-img-icon"></i>
+                        </div>
+                        <div class="hero-tag">SS 2025</div>
+                        <div class="hero-stats">
+                            <span class="num">30%</span>
+                            <span class="lbl">Off Today</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FEATURES STRIP ── -->
+    <section
+        style="background:var(--card-bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-6 col-md-3 border-end" style="border-color:var(--border)!important">
+                    <div class="feature-item border-0">
+                        <div class="feature-icon"><i class="bi bi-truck"></i></div>
+                        <div class="feature-title">Free Shipping</div>
+                        <div class="feature-desc">On all orders above $150</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 border-end" style="border-color:var(--border)!important">
+                    <div class="feature-item border-0">
+                        <div class="feature-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+                        <div class="feature-title">Easy Returns</div>
+                        <div class="feature-desc">30-day return policy</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 border-end" style="border-color:var(--border)!important">
+                    <div class="feature-item border-0">
+                        <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                        <div class="feature-title">Secure Payment</div>
+                        <div class="feature-desc">SSL encrypted checkout</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="feature-item border-0">
+                        <div class="feature-icon"><i class="bi bi-headset"></i></div>
+                        <div class="feature-title">24/7 Support</div>
+                        <div class="feature-desc">We're always here for you</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CATEGORIES ── -->
+    <section class="py-5 py-lg-6" style="padding-top:80px!important;padding-bottom:80px!important">
+        <div class="container">
+            <div class="row mb-5 fade-up">
+                <div class="col-md-6">
+                    <div class="section-label">Shop by Category</div>
+                    <h2 class="section-title">Find Your <em>Style</em></h2>
+                </div>
+                <div class="col-md-6 d-flex align-items-end justify-content-md-end mt-3 mt-md-0">
+                    <a href="#" class="btn-outline-luxe" style="border-color:var(--border);color:var(--dark)">
+                        View All Categories
+                    </a>
+                </div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-6 fade-up">
+                    <div class="category-card">
+                        <div class="cat-img" style="height:460px">
+                            <i class="bi bi-person-dress"></i>
+                        </div>
+                        <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+                        <div class="cat-info">
+                            <h5>Women's Collection</h5>
+                            <span>248 Products</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="row g-3 h-100">
+                        <div class="col-12 fade-up">
+                            <div class="category-card">
+                                <div class="cat-img" style="height:220px">
+                                    <i class="bi bi-briefcase"></i>
+                                </div>
+                                <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="cat-info">
+                                    <h5>Men's Collection</h5>
+                                    <span>186 Products</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 fade-up">
+                            <div class="category-card">
+                                <div class="cat-img" style="height:220px">
+                                    <i class="bi bi-watch"></i>
+                                </div>
+                                <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="cat-info">
+                                    <h5>Watches</h5>
+                                    <span>94 Products</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 fade-up">
+                            <div class="category-card">
+                                <div class="cat-img" style="height:220px">
+                                    <i class="bi bi-handbag"></i>
+                                </div>
+                                <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="cat-info">
+                                    <h5>Bags</h5>
+                                    <span>137 Products</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FEATURED PRODUCTS ── -->
+    <section style="background:var(--card-bg);padding:80px 0;border-top:1px solid var(--border);">
+        <div class="container">
+            <div class="row mb-5 align-items-end fade-up">
+                <div class="col-md-6">
+                    <div class="section-label">Handpicked For You</div>
+                    <h2 class="section-title">Trending <em>Now</em></h2>
+                </div>
+                <div class="col-md-6 d-flex justify-content-md-end gap-2 mt-3 mt-md-0">
+                    <button class="action-btn" style="width:44px;height:44px;font-size:1rem"><i
+                            class="bi bi-chevron-left"></i></button>
+                    <button class="action-btn"
+                        style="width:44px;height:44px;font-size:1rem;background:var(--dark);color:var(--cream);border-color:var(--dark)"><i
+                            class="bi bi-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="row g-3">
+
+                <!-- Product 1 -->
+                <div class="col-sm-6 col-lg-3 fade-up">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <i class="bi bi-person-dress"></i>
+                            <div class="product-badge">New</div>
+                            <div class="product-actions">
+                                <div class="action-btn"><i class="bi bi-heart"></i></div>
+                                <div class="action-btn"><i class="bi bi-eye"></i></div>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-category">Women · Dresses</div>
+                            <div class="product-name">Silk Evening Gown</div>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                                <span>(128)</span>
+                            </div>
+                            <div class="product-price">
+                                <div><span class="price-main">$249</span><span class="price-old">$320</span></div>
+                                <button class="add-to-cart"><i class="bi bi-bag-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-sm-6 col-lg-3 fade-up">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <i class="bi bi-handbag"></i>
+                            <div class="product-badge" style="background:var(--dark)">−30%</div>
+                            <div class="product-actions">
+                                <div class="action-btn"><i class="bi bi-heart"></i></div>
+                                <div class="action-btn"><i class="bi bi-eye"></i></div>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-category">Accessories · Bags</div>
+                            <div class="product-name">Leather Tote Bag</div>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                                <span>(204)</span>
+                            </div>
+                            <div class="product-price">
+                                <div><span class="price-main">$189</span><span class="price-old">$270</span></div>
+                                <button class="add-to-cart"><i class="bi bi-bag-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-sm-6 col-lg-3 fade-up">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <i class="bi bi-watch"></i>
+                            <div class="product-badge">Bestseller</div>
+                            <div class="product-actions">
+                                <div class="action-btn"><i class="bi bi-heart"></i></div>
+                                <div class="action-btn"><i class="bi bi-eye"></i></div>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-category">Accessories · Watches</div>
+                            <div class="product-name">Gold Minimalist Watch</div>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star"></i>
+                                <span>(87)</span>
+                            </div>
+                            <div class="product-price">
+                                <div><span class="price-main">$399</span></div>
+                                <button class="add-to-cart"><i class="bi bi-bag-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-sm-6 col-lg-3 fade-up">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <i class="bi bi-gem"></i>
+                            <div class="product-badge" style="background:#6B4A2A">Limited</div>
+                            <div class="product-actions">
+                                <div class="action-btn"><i class="bi bi-heart"></i></div>
+                                <div class="action-btn"><i class="bi bi-eye"></i></div>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <div class="product-category">Jewelry · Necklaces</div>
+                            <div class="product-name">Pearl Drop Necklace</div>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                                <span>(156)</span>
+                            </div>
+                            <div class="product-price">
+                                <div><span class="price-main">$129</span><span class="price-old">$180</span></div>
+                                <button class="add-to-cart"><i class="bi bi-bag-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="text-center mt-5 fade-up">
+                <a href="#" class="btn-primary-luxe">Load More Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── MID SALE BANNER ── -->
+    <section class="mid-banner text-center">
+        <div class="container">
+            <div class="fade-up">
+                <div class="section-label" style="justify-content:center;color:rgba(200,134,10,0.7)">Limited Time Offer
+                </div>
+                <div class="percent">UP TO 50% OFF</div>
+                <h2 style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--cream);margin:20px 0;">
+                    End of Season <em style="color:var(--accent)">Sale</em>
+                </h2>
+                <p style="color:rgba(245,240,232,0.5);max-width:400px;margin:0 auto 40px;line-height:1.8">
+                    Refresh your wardrobe with our biggest sale of the year. Hundreds of styles, deeply discounted.
+                </p>
+                <a href="#" class="btn-primary-luxe">Shop the Sale</a>
+            </div>
+            <!-- Countdown Timer -->
+            <div class="row justify-content-center mt-5 g-3">
+                <div class="col-auto">
+                    <div
+                        style="background:rgba(245,240,232,0.05);border:1px solid rgba(200,134,10,0.2);padding:20px 30px;min-width:90px">
+                        <div id="hours"
+                            style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;color:var(--cream)">
+                            12</div>
+                        <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                            Hours</div>
+                    </div>
+                </div>
+                <div class="col-auto d-flex align-items-center"
+                    style="font-size:2rem;color:var(--accent);font-family:'Playfair Display',serif;">:</div>
+                <div class="col-auto">
+                    <div
+                        style="background:rgba(245,240,232,0.05);border:1px solid rgba(200,134,10,0.2);padding:20px 30px;min-width:90px">
+                        <div id="mins"
+                            style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;color:var(--cream)">
+                            34</div>
+                        <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                            Minutes</div>
+                    </div>
+                </div>
+                <div class="col-auto d-flex align-items-center"
+                    style="font-size:2rem;color:var(--accent);font-family:'Playfair Display',serif;">:</div>
+                <div class="col-auto">
+                    <div
+                        style="background:rgba(245,240,232,0.05);border:1px solid rgba(200,134,10,0.2);padding:20px 30px;min-width:90px">
+                        <div id="secs"
+                            style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;color:var(--cream)">
+                            58</div>
+                        <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+                            Seconds</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section style="padding:80px 0;">
+        <div class="container">
+            <div class="text-center mb-5 fade-up">
+                <div class="section-label" style="justify-content:center;">What Clients Say</div>
+                <h2 class="section-title">Loved by <em>Thousands</em></h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-md-4 fade-up">
+                    <div style="background:var(--card-bg);border:1px solid var(--border);padding:36px;height:100%">
+                        <div style="color:var(--accent);font-size:0.85rem;margin-bottom:16px">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p
+                            style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:var(--dark);line-height:1.7;margin-bottom:24px">
+                            "The quality is simply outstanding. Every piece feels handcrafted and the packaging is
+                            divine."
+                        </p>
+                        <div style="display:flex;align-items:center;gap:12px">
+                            <div
+                                style="width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-light));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-family:'Playfair Display',serif">
+                                N</div>
+                            <div>
+                                <div style="font-weight:500;font-size:0.9rem">Nour El-Sayed</div>
+                                <div style="font-size:0.7rem;color:var(--muted);letter-spacing:1px">Verified Buyer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 fade-up">
+                    <div style="background:var(--dark);border:1px solid rgba(200,134,10,0.2);padding:36px;height:100%">
+                        <div style="color:var(--accent);font-size:0.85rem;margin-bottom:16px">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p
+                            style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:var(--cream);line-height:1.7;margin-bottom:24px">
+                            "I've been shopping here for 3 years. Their curation is unmatched — always ahead of the
+                            trends."
+                        </p>
+                        <div style="display:flex;align-items:center;gap:12px">
+                            <div
+                                style="width:44px;height:44px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-family:'Playfair Display',serif">
+                                K</div>
+                            <div>
+                                <div style="font-weight:500;font-size:0.9rem;color:var(--cream)">Karim Abdallah</div>
+                                <div style="font-size:0.7rem;color:var(--muted);letter-spacing:1px">Loyal Customer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 fade-up">
+                    <div style="background:var(--card-bg);border:1px solid var(--border);padding:36px;height:100%">
+                        <div style="color:var(--accent);font-size:0.85rem;margin-bottom:16px">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i>
+                        </div>
+                        <p
+                            style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:var(--dark);line-height:1.7;margin-bottom:24px">
+                            "Fast shipping, gorgeous packaging, and the pieces look even better in person. 10/10!"
+                        </p>
+                        <div style="display:flex;align-items:center;gap:12px">
+                            <div
+                                style="width:44px;height:44px;background:linear-gradient(135deg,var(--accent),var(--accent-light));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-family:'Playfair Display',serif">
+                                M</div>
+                            <div>
+                                <div style="font-weight:500;font-size:0.9rem">Malak Ibrahim</div>
+                                <div style="font-size:0.7rem;color:var(--muted);letter-spacing:1px">Verified Buyer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── NEWSLETTER ── -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-5 fade-up">
+                    <div
+                        style="font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:12px">
+                        Stay in the loop
+                    </div>
+                    <h3 class="newsletter-title">Get Exclusive <br />Offers & Updates</h3>
+                    <p style="color:rgba(255,255,255,0.7);margin-top:12px;font-size:0.9rem">
+                        Join 50,000+ style-conscious subscribers.
+                    </p>
+                </div>
+                <div class="col-lg-7 fade-up">
+                    <div class="d-flex gap-0">
+                        <input type="email" class="newsletter-input" placeholder="Your email address..." />
+                        <button class="btn-newsletter">Subscribe</button>
+                    </div>
+                    <div style="font-size:0.72rem;color:rgba(255,255,255,0.5);margin-top:10px">
+                        <i class="bi bi-shield-check me-1"></i>No spam. Unsubscribe anytime.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="footer-brand">LUXE</div>
+                    <p class="footer-desc">
+                        Redefining modern luxury fashion with curated collections for the discerning individual.
+                        Quality, style, and craftsmanship — always.
+                    </p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Shop</div>
+                    <a href="#" class="footer-link">New Arrivals</a>
+                    <a href="#" class="footer-link">Women</a>
+                    <a href="#" class="footer-link">Men</a>
+                    <a href="#" class="footer-link">Accessories</a>
+                    <a href="#" class="footer-link">Sale</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Help</div>
+                    <a href="#" class="footer-link">FAQ</a>
+                    <a href="#" class="footer-link">Shipping</a>
+                    <a href="#" class="footer-link">Returns</a>
+                    <a href="#" class="footer-link">Track Order</a>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-title">Contact</div>
+                    <div class="footer-link"><i class="bi bi-geo-alt me-2" style="color:var(--accent)"></i>23 Tahrir
+                        Square, Downtown Cairo, Egypt</div>
+                    <div class="footer-link"><i class="bi bi-envelope me-2"
+                            style="color:var(--accent)"></i>hello@luxestore.eg</div>
+                    <div class="footer-link"><i class="bi bi-telephone me-2" style="color:var(--accent)"></i>+20 (2)
+                        2579-0000</div>
+                    <div class="footer-link"><i class="bi bi-clock me-2" style="color:var(--accent)"></i>Sat–Thu, 10am –
+                        9pm</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 LUXE Fashion. All rights reserved.</p>
+                <div class="payment-icons">
+                    <span class="pay-icon">VISA</span>
+                    <span class="pay-icon">PAYPAL</span>
+                    <span class="pay-icon">APPLE PAY</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
